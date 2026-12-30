@@ -42,7 +42,7 @@ These are patterns in past orders. They do not prove that lateness alone causes 
 
 [![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Olist_dashboard_17986557327250/Olistdashboard)
 
-**Power BI**
+**Power BI** ([download the `.pbix` file, 53 MB](https://drive.google.com/file/d/1m6wOYt3Gyvow6Ac3TCNLpNcqNUwPzCWa/view))
 
 ![Power BI overview page](images/dashboard_powerbi_overview.png)
 ![Power BI delivery page](images/dashboard_powerbi_delivery.png)
