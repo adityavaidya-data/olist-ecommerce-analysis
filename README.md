@@ -2,7 +2,7 @@
 
 **Just 7% of parcels are late, but over half of those get one star.** This project uses 99,441 real orders from Olist, a Brazilian online marketplace (September 2016 to October 2018), to find what hurts customers most and what the company could do about it.
 
-### [Interactive story](https://adityavaidya-data.github.io/olist-ecommerce-analysis/) · [Tableau dashboard](https://public.tableau.com/views/Olist_dashboard_17986436386580/Olistdashboard) · [Report (PDF)](report/Olist_Ecommerce_Report.pdf) · [Excel dashboard](excel/Olist_dashboard.xlsx)
+### [Interactive story](https://adityavaidya-data.github.io/olist-ecommerce-analysis/) · [Tableau dashboard](https://public.tableau.com/views/Olist_dashboard_17986557327250/Olistdashboard) · [Report (PDF)](report/Olist_Ecommerce_Report.pdf) · [Excel dashboard](excel/Olist_dashboard.xlsx)
 
 [![99,441 orders, one point of light each, forming a map of Brazil](images/01_map.jpg)](https://adityavaidya-data.github.io/olist-ecommerce-analysis/)
 
@@ -38,9 +38,9 @@ These are patterns in past orders. They do not prove that lateness alone causes 
 
 ## The dashboards
 
-**Tableau** ([open it live](https://public.tableau.com/views/Olist_dashboard_17986436386580/Olistdashboard))
+**Tableau** ([open it live](https://public.tableau.com/views/Olist_dashboard_17986557327250/Olistdashboard))
 
-[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Olist_dashboard_17986436386580/Olistdashboard)
+[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Olist_dashboard_17986557327250/Olistdashboard)
 
 **Power BI**
 
