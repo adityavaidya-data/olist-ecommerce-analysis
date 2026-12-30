@@ -1,3 +1,4 @@
+-- Author: Aditya Vaidya
 -- Olist E-Commerce Analysis: 14 business questions
 -- Run 01_setup.sql first. Money is in Brazilian reais (R$).
 

@@ -1,3 +1,4 @@
+-- Author: Aditya Vaidya
 -- Olist E-Commerce Analysis: setup
 -- Load the nine Olist CSV files into the tables below first, then run this file once (MySQL 8).
 -- Tables: orders_dataset, order_item_dataset, order_payments_dataset, order_reviews_dataset,
