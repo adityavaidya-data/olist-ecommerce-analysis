@@ -42,6 +42,11 @@ These are patterns in past orders. They do not prove that lateness alone causes 
 
 [![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Olist_dashboard_17986436386580/Olistdashboard)
 
+**Power BI**
+
+![Power BI overview page](images/dashboard_powerbi_overview.png)
+![Power BI delivery page](images/dashboard_powerbi_delivery.png)
+
 **Excel** ([download](excel/Olist_dashboard.xlsx))
 
 ![Excel dashboard](images/dashboard_excel.png)
@@ -62,6 +67,8 @@ These are patterns in past orders. They do not prove that lateness alone causes 
 - **Revenue:** what customers paid, including freight, in Brazilian reais (R$).
 - **Customers:** people, matched on `customer_unique_id`. Olist gives every order a new `customer_id`, so counting that column counts orders.
 - **One row per order:** payments, reviews and items are summed to the order before joining. Joining them directly counts some orders several times.
+
+**Why Power BI differs a little:** it holds the 96,476 delivered orders and a sample of 9,646 reviews. Every other part of this project uses all 99,441 orders and 99,224 reviews. Power BI also counts only full days in delivery time (12.1 days instead of 12.5).
 
 ## Run it yourself
 
